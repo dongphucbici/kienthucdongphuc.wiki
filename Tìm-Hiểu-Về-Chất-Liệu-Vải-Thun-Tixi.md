@@ -1,4 +1,4 @@
-Vải thun tixi đang là một trong những chất liệu vải được thị trường quan tâm hiện nay, cùng chúng tôi tìm hiểu chi tiết loại vải này thông qua những chia sẻ bên dưới bạn nhé!
+[Vải thun tixi](https://github.com/dongphucbici/kienthucdongphuc/wiki/T%C3%ACm-Hi%E1%BB%83u-V%E1%BB%81-Ch%E1%BA%A5t-Li%E1%BB%87u-V%E1%BA%A3i-Thun-Tixi) đang là một trong những chất liệu vải được thị trường quan tâm hiện nay, cùng chúng tôi tìm hiểu chi tiết loại vải này thông qua những chia sẻ bên dưới bạn nhé!
 
 ## Vải Thun Tixi Là Gì?
 ✔ Một câu hỏi được khá nhiều người thắc mắc và mong muốn tìm lời giải đáp: Vải thun tixi là gì? 
