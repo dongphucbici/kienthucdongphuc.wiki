@@ -1,4 +1,4 @@
-Vải thun cotton 4 chiều là loại vải cao cấp được sử dụng phổ biến trong may mặc hiện nay. Đọc ngay những chia sẻ dưới đây để biết tuốc về chất liệu vải này bạn nhé!  
+[Vải thun cotton 4 chiều](https://github.com/dongphucbici/kienthucdongphuc/wiki/Nh%E1%BB%AFng-%C4%90i%E1%BB%81u-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt-V%E1%BB%81-V%E1%BA%A3i-Cotton-4-Chi%E1%BB%81u) là loại vải cao cấp được sử dụng phổ biến trong may mặc hiện nay. Đọc ngay những chia sẻ dưới đây để biết tuốc về chất liệu vải này bạn nhé!  
 ## Cotton 4 Chiều Là Gì? 
 ✔ Trong may mặc nói chung là ngành công nghiệp thời trang nói riêng có rất nhiều các loại vải được sử dụng và trở nên rất quen thuộc với mọi người như: vải cotton (100%, 65/35, 35/65..), vải kaki, vải cá sấu... Nhưng nếu đánh giá chất liệu được yêu thích và phổ biến nhất có lẽ cotton 4 chiều xứng danh hạng nhất. 
 
@@ -18,6 +18,8 @@ Vải thun cotton 2 chiều chỉ có thể co giãn được hoặc chiều nga
 
 Về chi phí
 Vải thun cotton 4 chiều có bề mặt khá mịn, mềm mại và độ co giãn tốt hơn nên có giá thành tương đối cao hơn so với vải thun cotton 2 chiều. 
+
+![](https://www.bici.vn/StoreData/images/PageData/cotton-4-chieu-la-gi.jpg)
 
 ## Ưu Điểm Vượt Trội Của Vải Thun Cotton 4 Chiều
 ✔ Người tiêu dùng không chỉ yêu thích thun cotton 4 chiều bởi độ co giãn của loại vải này mà còn bởi nhiều những ưu điểm vượt trội khác như:
