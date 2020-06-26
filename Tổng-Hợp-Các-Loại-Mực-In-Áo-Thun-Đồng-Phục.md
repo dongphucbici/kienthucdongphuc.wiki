@@ -1,4 +1,4 @@
-Bạn có biết các loại mực in áo thun đồng phục phổ biến nhất hiện nay là những cái tên nào không? Mời bạn cùng theo dõi những thông tin dưới đây để có kiến thức hữu ích cho mình bạn nhé!
+Bạn có biết [các loại mực in áo thun phổ biến](https://github.com/dongphucbici/kienthucdongphuc/wiki/T%E1%BB%95ng-H%E1%BB%A3p-C%C3%A1c-Lo%E1%BA%A1i-M%E1%BB%B1c-In-%C3%81o-Thun-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c) phổ biến nhất hiện nay là những cái tên nào không? Mời bạn cùng theo dõi những thông tin dưới đây để có kiến thức hữu ích cho mình bạn nhé!
 
 ## Các Loại Mực In Áo Thun Đồng Phục Phổ Biến Hiện Nay
 ✔ Trong in ấn may mặc hiện nay có 5 loại mực in áo thun thông dụng nhất như:
@@ -8,6 +8,7 @@ Bạn có biết các loại mực in áo thun đồng phục phổ biến nhấ
 * Mực UV
 * Mực Plastisol
 * Mực Sublimation
+
 ✔ Mỗi loại mực khác nhau sẽ có những đặc điểm riêng, cụ thể như sau:
 
 ➥ Mực in gốc nước
@@ -19,6 +20,7 @@ Bạn có biết các loại mực in áo thun đồng phục phổ biến nhấ
 * Khi in mực này thương lau bản bằng nước và dùng nước cất hoặc dung môi gốc nước để pha loãng. Cũng vì vậy mà loại mực này bám kém hơn mực dầu nhưng thân thiện hơn với môi trường. 
 * Trong ngành in ấn trên vải, mực in gốc nước được chia thành 2 loại là: hàng nước và bóng dẻo. Hàng nước là mực sẽ thấm xuống nền vải, còn bóng dẻo là mực tạo bề mặt gồ lên trên vải.
 * Tại thị trường Việt Nam, các loại mực gốc nước loại tốt phổ biến nhất là: Matsui, ColorLab, Silkflex, Shinalamura, Furukawa, CSC...
+
 ➥ Mực in gốc dầu
 
 * Mực có độ bám tốt hơn so với mực nước nhưng tỉ lệ độc hại cao hơn mực nước.
@@ -30,6 +32,7 @@ Bạn có biết các loại mực in áo thun đồng phục phổ biến nhấ
 * Là loại mực gốc dầu nhưng đã được cải tiến và xử lý trung gian giúp cải thiện những nhược điểm của loại dầu nguyên thủy. 
 * Mực UV có độ trong suốt, sử dụng trong in, làm bóng mờ, tạo gồ hạt trên bề mặt vật liệu, tạo nên độ sống động cho hình ảnh. 
 * Mực có độ bám tốt và in được trên nhiều chất liệu khác nhau.
+
 ➥ Mực in Plastisol
 
 * Là loại mực gốc dầu nhẹ. Loại mực này cần phải qua khâu xử lý nhiệt sau khi in trong nhiệt độ từ 160 trở lên trong thời gian ít nhất là 10 giây tùy theo đội giày vật liệu in. 
@@ -65,6 +68,7 @@ Bước 8: Lặp lại bước 6 và 7 để in các mẫu tiếp theo.
 * Kiểm tra độ đàn hồi của lớp in một phía và cả 2 phía (kéo chiều vải theo chiều vuông góc với sợi vải)
 * Kiểm tra đội linh hoạt xem mảnh vải nào cứng hơn
 * Cách Kiểm Tra Mực In Áo Thun Đồng Phục
+
 ✔ Để biết được mực in áo thun đồng phục có chất lượng hay không, bạn có thể tiến hành những cách sau:
 
 * Khi giặt, kiểm tra xem màu nước có thay đổi hay không, nếu màu nước bị đỏi chứng tỏ áo bạn bị ra màu.
