@@ -27,6 +27,7 @@ Bạn có biết [các loại mực in áo thun phổ biến](https://github.com
 * Tuy nhiên, loại mực này không thân thiện với môi trường do nguồn gốc chế xuất từ dầu mỏ. 
 * Mực có mùi dầu rất rõ, tùy vào khâu xử lý trung gian kỹ hay không sẽ cho mức độ mùi nặng nhẹ khác nhau.
 * Trong ngành in thường phân cấp độ độc hại của mực từ không chì (Lead Free), không kim loại nặng (Non-metal), không Phthalete (Phthalete free) hay không Formandehyde (Formandehyde free) ...và tùy theo các nước khác nhau sẽ có các tiêu chuẩn khác nhau về độ độc hại để bảo vệ cho người tiêu dùng.
+
 ➥ Mực UV
 
 * Là loại mực gốc dầu nhưng đã được cải tiến và xử lý trung gian giúp cải thiện những nhược điểm của loại dầu nguyên thủy. 
