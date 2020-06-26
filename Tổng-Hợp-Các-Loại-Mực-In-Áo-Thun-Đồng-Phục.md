@@ -38,6 +38,7 @@ Bạn có biết [các loại mực in áo thun phổ biến](https://github.com
 * Là loại mực gốc dầu nhẹ. Loại mực này cần phải qua khâu xử lý nhiệt sau khi in trong nhiệt độ từ 160 trở lên trong thời gian ít nhất là 10 giây tùy theo đội giày vật liệu in. 
 * Mực Plastisol thường khi ngửi khó nhận biết gốc dầu nhưng khi lau bản hoặc dùng dung môi pha thì mới lộ ra là gốc dầu.
 * Mực có độ bám tốt, độ bóng cao, tạo được bề mặt đẹp và có thể làm mờ tùy ý.
+
 ➥ Mực in Sublimation
 
 * Là loại mực in phổ biến sử dụng khi in chuyển nhiệt. Mực in Sublimation sau khi in lên giấy chuyển nhiệt chuyên dụng, người ta sẽ dùng nhiệt để ép sang một bề mặt khác. Dưới tác dụng của nhiệt, mực sẽ thăng hoa sang bề mặt cần in.
