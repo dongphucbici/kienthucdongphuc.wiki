@@ -1,4 +1,4 @@
-Chụp bản in lụa là một trong những bước quan trọng khi thực hiện in lụa. Nếu bạn quan tâm đến kỹ thuật này, hãy cùng đọc ngay những thông tin chia sẻ bên dưới nhé!  
+[Chụp bản in lụa](https://github.com/dongphucbici/kienthucdongphuc/wiki/Th%E1%BB%B1c-Hi%E1%BB%87n-C%C3%A1c-Ch%E1%BB%A5p-B%E1%BA%A3n-In-L%E1%BB%A5a-Nh%C6%B0-Th%E1%BA%BF-N%C3%A0o%3F) là một trong những bước quan trọng khi thực hiện in lụa. Nếu bạn quan tâm đến kỹ thuật này, hãy cùng đọc ngay những thông tin chia sẻ bên dưới nhé!  
 
 ## Chụp Bản In Lụa Là Gì?
 ✔ Chụp bản in lụa là công đoạn tạo hình sản phẩm in lên mặt bản in. Là quá trình tạo ra hình dáng sản phẩm trên bề mặt lưới in chuyên dụng để làm mực có thể đi qua và tạo hình in trên bề mặt cần in. 
