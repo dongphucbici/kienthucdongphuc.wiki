@@ -1,4 +1,4 @@
-Hiện nay, có rất nhiều quy định về trang phục công sở, điều này đã tạo nên sự hoang mang, lo lắng cho nhân viên. Đặc biệt là những người mới, chính vì thế bài viết sau đây sẽ gửi đến bạn một số những quy định cơ bản của đồng phục công sở. 
+Hiện nay, có rất nhiều [quy định về trang phục công sở](https://github.com/dongphucbici/kienthucdongphuc/wiki/Nh%E1%BB%AFng-Quy-%C4%90%E1%BB%8Bnh-V%E1%BB%81-Trang-Ph%E1%BB%A5c-C%C3%B4ng-S%E1%BB%9F-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt), điều này đã tạo nên sự hoang mang, lo lắng cho nhân viên. Đặc biệt là những người mới, chính vì thế bài viết sau đây sẽ gửi đến bạn một số những quy định cơ bản của đồng phục công sở. 
 
 ## Quy Định Về Trang Phục Công Sở Của Các Doanh Nghiệp Hiện Nay
 Nói đến Quy định về trang phục công sở, mỗi công ty doanh nghiệp sẽ áp dụng những quy định riêng biệt, dưới đây là một số quy định mà bạn có thể biết:
