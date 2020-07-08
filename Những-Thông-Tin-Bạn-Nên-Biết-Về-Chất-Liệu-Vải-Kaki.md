@@ -1,4 +1,4 @@
-Mặc dù không xa lạ gì với đời sống của chúng ta nhưng không phải ai cũng biết rõ về chất liệu vải kaki. Cùng BiCi tìm hiểu chi tiết về loại vải này để có thêm kiến thức hữu ích cho mình bạn nhé!
+Mặc dù không xa lạ gì với đời sống của chúng ta nhưng không phải ai cũng biết rõ về [chất liệu vải kaki](https://github.com/dongphucbici/kienthucdongphuc/wiki/Nh%E1%BB%AFng-Th%C3%B4ng-Tin-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt-V%E1%BB%81-Ch%E1%BA%A5t-Li%E1%BB%87u-V%E1%BA%A3i-Kaki). Cùng BiCi tìm hiểu chi tiết về loại vải này để có thêm kiến thức hữu ích cho mình bạn nhé!
 
 ## Vải Kaki Là Gì?
 
@@ -16,10 +16,15 @@ Bất kì một chất liệu vải nào cũng có những đặc tính vượt 
 
 ### Ưu điểm vải kaki
 Bền chắc, ít nhăn và không bị xù lông: vải kaki được đánh giá là một trong những loại vải bền nhất trên thị trường hiện nay. Nhờ vào kết cấu dệt sợi vải vô cùng chắc chắn, người dùng khi sử dụng vải kaki chẳng còn lo ngại vải bị nhăn nhàu. 
+
 Vải thoáng mát, dễ chịu: chính nhờ vào khả năng thoáng khí và thấm hút tuyệt vời của vải kaki đã tạo nên ưu điểm này. Bên cạnh đó, đa số vải kaki cũng không gây bó sát nên mang đến cảm giác dễ chịu cho người mặc.
+
 Thân thiện với môi trường: thành phần vải làm từ sợi thiên nhiên nên có khả năng phân hủy khi không sử dụng và thân thiện với môi trường.
+
 Dễ nhuộm màu: trong quá trình sản xuất vải kaki, người ta thường thêm một số chất hóa học với mong muốn tạo ra nhiều màu sắc và mẫu mã vải hơn. Quá trình nhuộm vải cũng trở nên dễ dàng hơn và cung ứng cho thị trường nhiều sự lựa chọn.
+
 Độ bền màu của vải cũng là một ưu điểm lớn.
+
 ### Nhược điểm vải kaki
 Chất vải cứng cáp, không phù hợp với những thiết kế cầu kỳ: vải có độ co giãn kém nên chúng không phù hợp cho những thiết kế đòi hỏi sự chi tiết, cầu kỳ cao.  
 Giá bán vải kaki đắt: thành phần cotton trong vải kaki khiến cho chất liệu này có giá thành đặt. Tuy nhiên, bạn không cần quá lo, bởi các nhà sản xuất vẫn thường thêm một số chất liệu khác vào để giảm giá thành sản phẩm.
